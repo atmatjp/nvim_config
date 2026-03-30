@@ -9,5 +9,5 @@ opt.shiftwidth = 3
 opt.number = true
 opt.wrap = false
 opt.cursorline = true
-opt.mouse = 'v'
+opt.mouse = 'a'
 opt.clipboard:append({ "unnamedplus" })
